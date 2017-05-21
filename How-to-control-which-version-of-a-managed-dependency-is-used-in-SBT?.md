@@ -19,4 +19,5 @@ We can set desired version as follow:
   - `(,2.0]` matches all versions lower or equal to `2.0`.
   - `(,2.0[` matches all versions lower than `2.0`.
 
-References: http://alvinalexander.com/scala/sbt-how-to-control-managed-dependencies-versions
+References: 
+- http://alvinalexander.com/scala/sbt-how-to-control-managed-dependencies-versions
