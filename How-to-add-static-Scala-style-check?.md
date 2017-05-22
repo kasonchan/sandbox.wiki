@@ -11,7 +11,7 @@ sbt scalastyleGenerateConfig
 ```
 - We can initialize a style check by
 ```
-sbt scalastyleGenerateConfig
+sbt scalastyle
 ```
 - We can add the following to `build.sbt` to ensure check the style before compiling. Note that this makes the compile task dependent on the scalastyle task, and the scalastyle task executes first. This can cause problems because if the code doesn’t compile, you’ll get the scalastyle errors messages, not the scalac ones.
 ```
